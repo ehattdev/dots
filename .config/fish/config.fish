@@ -74,3 +74,7 @@ end
 starship init fish | source
 enable_transience
 zoxide init fish | source
+carapace _carapace | source
+if status is-interactive
+    atuin init fish | source
+end
